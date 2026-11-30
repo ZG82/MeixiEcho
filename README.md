@@ -16,7 +16,7 @@
   - hexinwen--第二章部分原创BGN制作者
   - lizhiqing--第三章电视视频制作者
   - lijunze--游戏内测玩家，给出修改建议
-  - zhangxu--游戏内测玩家，给出修改建议
+  - zhangxu--游戏内测玩家，给出修改建议 @zhangxu061107 
 
 <p align="center">
   <img src="PromoWeb/public/media/hero-poster-key-art.png" alt="《梅溪回响》主视觉" width="900" />
